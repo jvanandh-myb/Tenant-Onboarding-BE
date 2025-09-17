@@ -1,0 +1,12 @@
+export const currentDate = new Date();
+export const firstDayOfLastMonth = new Date(currentDate.getFullYear(), currentDate.getMonth() - 1, 1);
+export const lastDayOfLastMonth = new Date(currentDate.getFullYear(), currentDate.getMonth(), 0);
+export const firstDayOfCurrentMonth = new Date(currentDate.getFullYear(), currentDate.getMonth(), 1);
+export const lastDayOfCurrentMonth = new Date(currentDate.getFullYear(), currentDate.getMonth() + 1, 0);
+export const tenDaysAgo = new Date(); tenDaysAgo.setDate(tenDaysAgo.getDate() - 10);
+export const tweleveDaysAgo = new Date();
+tweleveDaysAgo.setDate(tweleveDaysAgo.getDate() - 12);
+export const twentyDays = new Date();
+twentyDays.setDate(twentyDays.getDate() + 20);
+export const sevenDaysAgo = new Date();
+sevenDaysAgo.setDate(sevenDaysAgo.getDate() - 7);
